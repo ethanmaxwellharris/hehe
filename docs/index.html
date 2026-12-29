@@ -44,6 +44,127 @@
           <article><span class="pillar-num">02</span><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><h3>Holdings</h3><p>The HEHE brand canon preserves four founding design boards, written standards and reusable design tokens as a versioned institutional archive.</p><span class="pillar-tag">Keep what matters.</span></article>
           <article><span class="pillar-num">03</span><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m2 20 7-13 5 9 3-5 5 9H2Z"/><path d="m7 11 2 2 2-2"/></svg><h3>Endeavors</h3><p>The Morning Gazette, GHOST_FRAME and the Stan Goblin Terminal explore editorial automation, machine-assisted filmmaking and comparative market data.</p><span class="pillar-tag">Follow the question.</span></article>
         </div>
+        <div class="work" id="selected-work">
+          <div class="section-top">
+            <div class="section-label"><span>02 / Portfolio · Selected work</span><span class="brass-rule" aria-hidden="true"></span></div>
+            <div>
+              <h2 id="selected-work-title">Things we built<br>because we wanted them.</h2>
+              <p class="lead">Most of what follows started as a personal itch: a lifting log that felt like a game, a guild roster, a terminal for pricing used game consoles. Some are open to anyone, some sit behind a login, and each one is labeled honestly.</p>
+            </div>
+          </div>
+
+          <div class="work-list">
+            <article class="work-item" id="work-stan-goblin-terminal">
+              <figure class="work-media">
+                <div class="media-pair">
+                  <div class="frame"><img src="assets/img/work/stan-goblin-terminal-sample-desktop.webp" alt="The Stan Goblin Terminal hunt view with synthetic sample listings" width="1265" height="900" loading="lazy"></div>
+                  <div class="phone"><img src="assets/img/work/stan-goblin-terminal-sample-phone.webp" alt="The Stan Goblin Terminal on a phone, sample data" width="780" height="1688" loading="lazy"></div>
+                </div>
+                <figcaption>Shown with synthetic sample data. The live terminal is private.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">01</span><span class="work-state private">Private, in use</span></div>
+                <h3>The Stan Goblin Terminal</h3>
+                <p class="work-hook">We don't chase the bag. We calculate its spread.</p>
+                <p>A dense terminal that compares secondhand game console listings with GameStop trade-in values and flags the ones worth a trip. Cash profit and store-credit surplus are always shown as separate numbers, every captured listing stays on the board, and a listing with missing parts can't be flagged as a buy.</p>
+                <p>It reads a Google Sheet through view-only access and sits behind a password.</p>
+                <p class="work-tech">Next.js · Google Sheets (view-only) · Vercel</p>
+              </div>
+            </article>
+
+            <article class="work-item flip" id="work-strength-guild">
+              <figure class="work-media">
+                <div class="frame"><img src="assets/img/work/strength-guild-hall-sample-desktop.webp" alt="The Strength Guild roster, the Hall, with the fictional sample members" width="1600" height="1414" loading="lazy"></div>
+                <figcaption>Local preview with the app's fictional sample members.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">02</span><span class="work-state private">Private, invite-only</span></div>
+                <h3>The Strength Guild</h3>
+                <p class="work-hook">Apprentice until the first meet. After that, the total decides.</p>
+                <p>An invite-only roster for a powerlifting guild. Everyone starts as an Apprentice; after a first full-power meet, the best competition total, scored with DOTS, sets the rank on a ladder from Initiate to Grandmaster.</p>
+                <p>Members link their OpenPowerlifting history and confirm it before anything is saved, and can mark a merged meet as "not mine." The tricky part was making rank fair across sex and bodyweight without pretending the archive is perfect.</p>
+                <p class="work-tech">Next.js · libSQL / Turso · OpenPowerlifting data</p>
+                <a class="work-link" href="https://the-strength-guild.vercel.app/">Visit the sign-in page ↗</a>
+              </div>
+            </article>
+
+            <article class="work-item" id="work-powerscale">
+              <figure class="work-media">
+                <div class="frame"><img src="assets/img/work/powerscale-milestones-demo-desktop.webp" alt="PowerScale milestones list with demo data" width="1600" height="1000" loading="lazy"></div>
+                <figcaption>Shown with the app's built-in demo data.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">03</span><span class="work-state">Live · Community alpha</span></div>
+                <h3>PowerScale</h3>
+                <p class="work-hook">Turn every workout into a legendary attack.</p>
+                <p>A training log that converts real lifting and cardio into energy. As the lifetime total grows, you unlock techniques borrowed from games, anime and legend, 56 milestones from 1 MJ to 140 GJ, each with its own pixel-art trophy.</p>
+                <p>It rewards consistency over perfection, needs no account, and keeps your data on your device.</p>
+                <p class="work-tech">React · TypeScript · Vite · Tailwind CSS</p>
+                <a class="work-link" href="https://powerscale9000.vercel.app/">Open PowerScale ↗</a>
+              </div>
+            </article>
+
+            <article class="work-item flip" id="work-iron-milestones">
+              <figure class="work-media">
+                <div class="frame"><img src="assets/img/work/iron-milestones-codex-desktop.webp" alt="Iron Milestones, the Codex of Iron achievement pages" width="1600" height="1000" loading="lazy"></div>
+                <figcaption>The Codex of Iron, before any lifts are logged.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">04</span><span class="work-state">Live · Community alpha</span></div>
+                <h3>Iron Milestones</h3>
+                <p class="work-hook">The Codex of Iron: a grimoire of 142 achievements from the history of strength.</p>
+                <p>A strength tracker that turns squat, bench and deadlift progress into a journey through the recorded deeds of lifters like Hermann Goerner, Doug Hepburn and Ed Coan. Each codex page carries its lore, a rarity and live progress.</p>
+                <p>Logging is mobile-first, with estimated one-rep maxes and automatic PR detection. It works offline in the browser, with optional account sync. The look is part Vitruvian Man, part Encarta '96.</p>
+                <p class="work-tech">Next.js · TypeScript · Tailwind CSS · Supabase (optional sync)</p>
+                <a class="work-link" href="https://iron-milestones.vercel.app/">Open Iron Milestones ↗</a>
+              </div>
+            </article>
+
+            <article class="work-item" id="work-pokemon-quiz">
+              <figure class="work-media">
+                <div class="media-pair">
+                  <div class="frame"><img src="assets/img/work/pokemon-archetype-quiz-desktop.webp" alt="Which Pokémon Are You? quiz landing page" width="1600" height="1000" loading="lazy"></div>
+                  <div class="phone"><img src="assets/img/work/pokemon-archetype-quiz-phone.webp" alt="Which Pokémon Are You? on a phone" width="780" height="1688" loading="lazy"></div>
+                </div>
+                <figcaption>Unofficial fan project.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">05</span><span class="work-state">Live</span></div>
+                <h3>Which Pokémon Are You?</h3>
+                <p class="work-hook">No favorite-color questions. Just real situations.</p>
+                <p>A 15-question personality quiz that sorts you into one of 10 trainer archetypes and matches you with one of 50 Pokémon. Answers are scored against how random answering would land, so no archetype wins just because it appears in more options.</p>
+                <p>It's a static site with no backend, and results are shareable by link. Unofficial fan project, not affiliated with Nintendo, Game Freak, Creatures or The Pokémon Company.</p>
+                <p class="work-tech">Static HTML, CSS and JavaScript · Vercel</p>
+                <a class="work-link" href="https://pokemon-archetype-quiz.vercel.app/">Take the quiz ↗</a>
+              </div>
+            </article>
+
+            <article class="work-item flip" id="work-gta-vi-daily-register">
+              <figure class="work-media">
+                <div class="frame crop"><img src="assets/img/work/gta-vi-daily-register-desktop.webp" alt="GTA VI Daily Register, issue 028, November 26, 2026" width="1402" height="1672" loading="lazy"></div>
+                <figcaption>Issue No. 028, November 26, 2026.</figcaption>
+              </figure>
+              <div class="work-body">
+                <div class="work-meta"><span class="work-id">06</span><span class="work-state">Published issues</span></div>
+                <h3>GTA VI Daily Register</h3>
+                <p class="work-hook">A daily zine of what GTA VI fans were talking about on X.</p>
+                <p>Each issue gathers a day's GTA VI chatter into a magazine-style page: the highlight of the day, the top topics, and the notable posts ranked, with rumors labeled as rumors.</p>
+                <p>The design is deliberately loud, closer to a printed zine than a feed.</p>
+                <a class="work-link" href="https://gta-vi-daily-register-test-run-oct-29-r7la.pages.grok.bot/">Read the Register ↗</a>
+              </div>
+            </article>
+          </div>
+          <p class="work-note">These are independent projects and prototypes, not a list of commercial offerings. Screenshots marked as sample or demo data do not show real listings or real members.</p>
+        </div>
+      </div>
+    </section>
+    <section class="work-close" aria-labelledby="close-title">
+      <div class="wrap close-grid">
+        <div class="section-label"><span>More to come</span><span class="brass-rule" aria-hidden="true"></span></div>
+        <div>
+          <h2 id="close-title">The notebook<br>stays open.</h2>
+          <p>Some of these are finished, some are still being tinkered with, and a few more are waiting their turn. That's roughly the plan.</p>
+        </div>
       </div>
     </section>
     <section id="endeavors" class="endeavors" aria-labelledby="endeavors-title">

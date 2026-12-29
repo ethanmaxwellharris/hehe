@@ -1,6 +1,6 @@
 # hehe. / Digital edition 001
 
-Portable, no-build static founding edition. `docs/` is the complete deployable web root. No runtime dependency, analytics, external requests, contact capture, storefront, or backend. Relative assets support GitHub project subpaths as well as custom domains. The site is an informational project/brand preview, not an operational business website.
+Portable, no-build static founding edition. `docs/` is the complete deployable web root. No runtime dependency, analytics, external asset requests, contact capture, storefront, or backend. Relative assets support GitHub project subpaths as well as custom domains. The site is an informational project/brand preview, not an operational business website. Outbound links go to the public source repository and to approved project URLs.
 
 ## Preview
 Open `docs/index.html` or run `python -m http.server 8000 --directory docs`, then visit localhost:8000. No installation is required.
@@ -21,13 +21,13 @@ Deploy the contents of `docs/` as a static web root on a suitable provider or a 
 HEHE Brand Canon v1.0: archived in Drive under Active Projects / HEHE / Brand Canon v1.0. Read it before editing. `design-tokens.reference.json` is a public-safe subset for implementation reference; CSS variables are in `docs/assets/css/tokens.css`. The proposed font families use local/system fallbacks only, so actual appearance depends on installed fonts. Do not distribute font binaries without approval; establish production vector wordmark and licensed webfont strategy later. Wordmark and monogram are provisional, not approved master geometry. Ridge art is an original procedural SVG, not a photo or representation of owned land.
 
 ## Content constraints
-No LLC suffix, fabricated company scale, client logos, case studies, email, street address or contact form until confirmed. The approved creative tagline is not a legal representation of formation; the footer identifies this as a brand initiative in development. Public preview only, not legal or commercial launch. Keep existing projects independent unless approved for publication. All project cards describe categories rather than claiming actual subsidiaries or holdings.
+No LLC suffix, fabricated company scale, client logos, case studies, email, street address or contact form until confirmed. The approved creative tagline is not a legal representation of formation; the footer identifies this as a brand initiative in development. Public preview only, not legal or commercial launch. Keep existing projects independent unless approved for publication. The three portfolio category cards describe ways of working rather than claiming actual subsidiaries or holdings. The selected-work entries below those cards are approved project write-ups, labeled live, private, or published as shown.
 
 ## Structure
 - `docs/index.html`: semantic content and sections
 - `docs/assets/css/tokens.css`: palette and typography tokens
 - `docs/assets/css/site.css`: layout and responsive styles
-- `docs/assets/img/`: reusable local vector imagery and favicon
+- `docs/assets/img/`: reusable local vector imagery, favicon, and optimized selected-work screenshots
 - `tests/check_site.py`: dependency-free static validation
 - `design-tokens.reference.json`: reference snapshot
 - `README.md`: hosting and migration
